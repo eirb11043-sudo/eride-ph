@@ -27,4 +27,4 @@ return (
 <footer style={{background:'#101418',color:'#fff',padding:'32px 20px',textAlign:'center'}}><b style={{fontSize:20}}>⚡ E-RIDE <span style={{color:'#20E890'}}>PH</span></b><p style={{color:'#94A3B8',fontSize:13}}>Founder & CEO: Exequiel Ian Raymond Bas • exequiel.bas@eride.ph • Cagayan de Oro</p><p style={{color:'#68737D',fontSize:12}}>© 2026 E-RIDE PH — Ride Smart. Ride Electric. Ride Green.</p></footer>
 </main>
 )
-                                                                                                                                                                   }
+}
