@@ -3,7 +3,7 @@ return (
 <main style={{fontFamily:'system-ui',margin:0,background:'#101418',color:'#fff'}}>
 <div style={{background:'#064E3B',padding:'14px 20px',display:'flex',justifyContent:'space-between'}}><b style={{fontSize:22}}>⚡ E-RIDE <span style={{color:'#00C853'}}>PH</span></b><span style={{background:'#00C853',color:'#000',padding:'6px 14px',borderRadius:20,fontWeight:'bold',fontSize:12}}>● LIVE • CDO</span></div>
 <div style={{width:'100%',background:'#000'}}>
-<img src="/hero.jpg" alt="E-RIDE PH" style={{width:'100%',height:'auto',minHeight:280,objectFit:'cover',display:'block'}} />
+<img src="https://raw.githubusercontent.com/eirb11043-sudo/eride-ph/main/Meta_AI_AQMykHSzVFRBRHBathIvhEseXEGGb-S0E9OLkj8FgdqE2mh27NV9WKM6E3NOSSmi_T8ym4bEsQpxQRfMwMcS7EPE_20261201_094531.jpg" alt="E-RIDE PH" style={{width:'100%',height:'auto',minHeight:280,objectFit:'cover',display:'block'}} />
 </div>
 <div style={{maxWidth:1000,margin:'0 auto',padding:24,background:'#fff',color:'#101418',borderRadius:20,marginTop:-20,position:'relative',boxShadow:'0 20px 50px rgba(0,0,0,0.3)'}}>
 <p style={{color:'#00C853',fontWeight:'bold',letterSpacing:2,fontSize:12,margin:0}}>ELECTRIC MOBILITY • PHILIPPINES</p>
